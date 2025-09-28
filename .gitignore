@@ -1,0 +1,99 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+pip-wheel-metadata/
+wheelhouse/
+
+# Virtualenv
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Local env files / secrets
+.env
+.env.*.local
+secrets.json
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# OS generated files
+*.swp
+*~ 
+*.bak
+
+# Tools
+.venv/
+pytest_cache/
+coverage/
+
+# Optional: ignore built artifacts, test outputs, or videos (if you don't want to commit them)
+*.mp4
+*.mkv
+*.avi
+
+# keep requirements and source code tracked
+!/requirements.txt
+!/README.md
